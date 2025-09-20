@@ -1,0 +1,147 @@
+{
+  "tickets": [
+    {
+      "id": "7628736f-920e-4211-a23a-095fec6eec93",
+      "title": "Problema 1",
+      "description": "Ocurrió un error en el sistema",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "ticket-001",
+      "title": "Error de conexión",
+      "description": "No se puede conectar a la base de datos",
+      "status": "asignado",
+      "priority": "high",
+      "assignedUser": "Juan Pérez"
+    },
+    {
+      "id": "ticket-002",
+      "title": "Problema de interfaz",
+      "description": "Los botones no responden correctamente",
+      "status": "en_progreso",
+      "priority": "low",
+      "assignedUser": "María García"
+    },
+    {
+      "id": "ticket-003",
+      "title": "Bug en el login",
+      "description": "Error al iniciar sesión con credenciales válidas",
+      "status": "resuelto",
+      "priority": "high",
+      "assignedUser": "Carlos López"
+    },
+    {
+      "id": "ticket-004",
+      "title": "Mejora de rendimiento",
+      "description": "El sistema funciona lento en horas pico",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "ticket-005",
+      "title": "Error 404",
+      "description": "Página no encontrada en módulo de reportes",
+      "status": "asignado",
+      "priority": "medium",
+      "assignedUser": "Ana Martín"
+    },
+    {
+      "id": "ticket-006",
+      "title": "Actualización de seguridad",
+      "description": "Aplicar parches de seguridad pendientes",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "ticket-007",
+      "title": "Problema de email",
+      "description": "No se envían las notificaciones por email",
+      "status": "en_progreso",
+      "priority": "medium",
+      "assignedUser": "Pedro Silva"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "320e4499-b731-477e-acde-67ba13abe8cd",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "7628736f-920e-4211-a23a-095fec6eec93"
+    },
+    {
+      "id": "notif-001",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error de conexión",
+      "status": "pending",
+      "ticketId": "ticket-001"
+    },
+    {
+      "id": "notif-002",
+      "type": "email",
+      "message": "El ticket ticket-001 fue asignado a Juan Pérez",
+      "status": "pending",
+      "ticketId": "ticket-001"
+    },
+    {
+      "id": "notif-003",
+      "type": "push",
+      "message": "El ticket ticket-001 cambió a asignado",
+      "status": "pending",
+      "ticketId": "ticket-001"
+    },
+    {
+      "id": "notif-004",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema de interfaz",
+      "status": "pending",
+      "ticketId": "ticket-002"
+    },
+    {
+      "id": "notif-005",
+      "type": "email",
+      "message": "El ticket ticket-002 fue asignado a María García",
+      "status": "pending",
+      "ticketId": "ticket-002"
+    },
+    {
+      "id": "notif-006",
+      "type": "email",
+      "message": "Nuevo ticket creado: Bug en el login",
+      "status": "pending",
+      "ticketId": "ticket-003"
+    },
+    {
+      "id": "notif-007",
+      "type": "push",
+      "message": "El ticket ticket-003 cambió a resuelto",
+      "status": "pending",
+      "ticketId": "ticket-003"
+    },
+    {
+      "id": "notif-008",
+      "type": "email",
+      "message": "Nuevo ticket creado: Mejora de rendimiento",
+      "status": "pending",
+      "ticketId": "ticket-004"
+    },
+    {
+      "id": "notif-009",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error 404",
+      "status": "pending",
+      "ticketId": "ticket-005"
+    },
+    {
+      "id": "notif-010",
+      "type": "email",
+      "message": "El ticket ticket-005 fue asignado a Ana Martín",
+      "status": "pending",
+      "ticketId": "ticket-005"
+    }
+  ]
+}
